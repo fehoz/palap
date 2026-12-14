@@ -1,0 +1,4 @@
+[project]
+name = "palap"
+version = "0.1.0"
+description = "palap: compact csv utility for ragged rows (python)"
